@@ -1346,7 +1346,8 @@ padding:14px 34px;
     justify-content:space-between;
     align-items:center;
     gap:90px;
-    padding:70px 9%;
+    /* same side space as "Our Collections" (.container: 90% wide, max 1320px, centered) */
+    padding:70px max(5%, calc((100% - 1320px) / 2));
     background:#ffffff;
     font-family:'Montserrat',sans-serif;
 }
@@ -1433,7 +1434,7 @@ padding:14px 34px;
 /* ---- Mobile: even softer image corner radius + further reduced top/bottom space ---- */
 @media(max-width:768px){
 .about-section{
-    padding:50px 6%;
+    padding:50px 5%;
 }
 .about-image img{
     border-radius:5px;
