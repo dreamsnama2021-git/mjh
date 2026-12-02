@@ -787,7 +787,8 @@ font-size:16px;
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:'Montserrat',sans-serif;background:#111}
-.hero{position:relative;height:100vh;overflow:hidden}
+/* Fill exactly one screen below the 80px header (svh ignores mobile browser bars) */
+.hero{position:relative;height:calc(100vh - 80px);height:calc(100svh - 80px);min-height:480px;overflow:hidden}
 .slide{
     position:absolute;
     inset:0;
@@ -861,6 +862,18 @@ h1{font-size:42px}
 p{font-size:15px;margin-bottom:22px;line-height:1.6}
 .btns{gap:10px}
 .btn{padding:12px 22px;font-size:14px}
+}
+
+/* Short screens (small laptops): shrink the text so it stays inside the banner */
+@media(min-width:769px) and (max-height:700px){
+h1{font-size:54px}
+p{font-size:16px;margin-bottom:24px}
+.tag{margin-bottom:14px}
+}
+@media(max-width:768px) and (max-height:700px){
+h1{font-size:34px}
+.content{bottom:50px}
+p{margin-bottom:16px}
 }
 </style>
 
